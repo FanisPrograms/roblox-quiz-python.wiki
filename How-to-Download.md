@@ -1,0 +1,1 @@
+To download, first install Python. Then click Releases. Make sure that the release you choose is the Latest. Then click on "source code .zip" . Wait for the zip to download and then un-zip it. Lastly , open the un-zipped zip file and run main.py .
